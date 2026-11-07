@@ -1,6 +1,6 @@
 module github.com/bots-go-framework/bots-fw-whatsapp
 
-go 1.26.0
+go 1.27.0
 
 toolchain go1.27.3
 
@@ -13,8 +13,8 @@ require (
 )
 
 require (
-	github.com/strongo/analytics v0.2.5 // indirect
-	github.com/strongo/i18n v0.8.15 // indirect
-	github.com/strongo/slice v0.3.10 // indirect
-	github.com/strongo/validation v0.0.13 // indirect
+	github.com/strongo/analytics v0.2.12 // indirect
+	github.com/strongo/i18n v0.8.25 // indirect
+	github.com/strongo/slice v0.3.14 // indirect
+	github.com/strongo/validation v0.0.17 // indirect
 )
