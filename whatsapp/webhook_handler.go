@@ -2,7 +2,8 @@ package whatsapp
 
 import (
 	"context"
-	"encoding/json"
+	jsonv1 "encoding/json"
+	"encoding/json/v2"
 	"io"
 	"net/http"
 
@@ -134,7 +135,7 @@ func (h *WebhookHandler) handleEvent(w http.ResponseWriter, r *http.Request) {
 	}
 
 	var payload WebhookPayload
-	if err = json.Unmarshal(body, &payload); err != nil {
+	if err = json.Unmarshal(body, &payload, jsonv1.DefaultOptionsV1()); err != nil {
 		// A signed but unparseable body is our bug, not an attack. 400 rather than
 		// 500: retrying identical bytes would fail identically.
 		logus.Errorf(ctx, "wa webhook: signed payload failed to parse: %v", err)
