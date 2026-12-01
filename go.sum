@@ -12,6 +12,8 @@ github.com/bots-go-framework/bots-api-whatsapp v0.3.10 h1:Pp+R75QJ893Bcwp5khCqeB
 github.com/bots-go-framework/bots-api-whatsapp v0.3.10/go.mod h1:ySJlxh6+6+QM6Y2xInRLS47D4E7DRGUqjQsFcCKfFDQ=
 github.com/bots-go-framework/bots-api-whatsapp v0.3.12 h1:Xf8BLVz4ByVY3cnBm+8mSNaSpZzPTSotLNHoRuUbXsM=
 github.com/bots-go-framework/bots-api-whatsapp v0.3.12/go.mod h1:E0G8ubTv0nlqyVhe3tZiCbKZTmQCt2R1Jg6NS5aKd7E=
+github.com/bots-go-framework/bots-api-whatsapp v0.3.13 h1:c2i1mwn1VkXEXsqtrDnqFFsrKnR6aYkY08t0yvj4y0c=
+github.com/bots-go-framework/bots-api-whatsapp v0.3.13/go.mod h1:6PIXfe6j75MvlJw2dOOI7CtYHQDYUwBg8KJfynXIFZc=
 github.com/bots-go-framework/bots-fw v0.76.1 h1:3VmlPjKbUqU+ktOgLT02sUeQaEC6imjSgYjlgsXH41M=
 github.com/bots-go-framework/bots-fw v0.76.1/go.mod h1:gaVE8BOn9IUdCwbk38ik6RQ5SGBoeMNAyg9li6yBoO0=
 github.com/bots-go-framework/bots-fw v0.77.8 h1:48apRreosjFZGCWEZtSSpyfk4keowvrd1lizYA6eW1o=
