@@ -2,13 +2,13 @@ module github.com/bots-go-framework/bots-fw-whatsapp
 
 go 1.27.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
-	github.com/bots-go-framework/bots-api-whatsapp v0.3.13
+	github.com/bots-go-framework/bots-api-whatsapp v0.3.14
 	github.com/bots-go-framework/bots-fw v0.77.10
 	github.com/bots-go-framework/bots-fw-store v0.14.2
-	github.com/bots-go-framework/bots-go-core v0.3.9
+	github.com/bots-go-framework/bots-go-core v0.3.10
 	github.com/strongo/logus v0.4.9
 )
 

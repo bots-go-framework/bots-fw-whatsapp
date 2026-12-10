@@ -1,11 +1,11 @@
-github.com/bots-go-framework/bots-api-whatsapp v0.3.13 h1:c2i1mwn1VkXEXsqtrDnqFFsrKnR6aYkY08t0yvj4y0c=
-github.com/bots-go-framework/bots-api-whatsapp v0.3.13/go.mod h1:6PIXfe6j75MvlJw2dOOI7CtYHQDYUwBg8KJfynXIFZc=
+github.com/bots-go-framework/bots-api-whatsapp v0.3.14 h1:uMTQOytU3gJt0vuQ5CirXbp8p9pXYuhcM9N2NHyOLa8=
+github.com/bots-go-framework/bots-api-whatsapp v0.3.14/go.mod h1:geqBnSnMLJIFio1iClhz5CcMJc1R+XU8JsLCh9fYuk8=
 github.com/bots-go-framework/bots-fw v0.77.10 h1:+t4NIz688zMHh5fI1rLIsi4O8hawik/DzLvCdGOClOs=
 github.com/bots-go-framework/bots-fw v0.77.10/go.mod h1:E+9cfGWfvPqXCsSpmTYzSboMWWkp4kNC/bwAXx4X+uc=
 github.com/bots-go-framework/bots-fw-store v0.14.2 h1:j/tiJ15/ZaKg5vjcvU4nNotzWMzZPiPdiw33ESTzS+c=
 github.com/bots-go-framework/bots-fw-store v0.14.2/go.mod h1:UcXrzir1gspGM7NAOThs0lP/QHPX/pWe81HK5wy7Ndo=
-github.com/bots-go-framework/bots-go-core v0.3.9 h1:1kb7+PHFrgvZMMlUljKzTC7pwyOHJjLGqWrb1dwH1cA=
-github.com/bots-go-framework/bots-go-core v0.3.9/go.mod h1:VC803Q18PVN9RxuyZHiA1TnqmEI0NhcMpyBe3Y3DQCg=
+github.com/bots-go-framework/bots-go-core v0.3.10 h1:KPbzqXTrbRFGLP+ERi8P1vSSAyMj+ym3lnCqCS4CVT0=
+github.com/bots-go-framework/bots-go-core v0.3.10/go.mod h1:m/c5kMHS31ewi1tfhJUxl+zz32cpzrZtDygD3QOFHTE=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
 github.com/strongo/analytics v0.2.13 h1:PX6hryuEebeiDjbJcTVUZkgKilaRCjcK7e2qYfkICoE=
