@@ -12,8 +12,8 @@ github.com/strongo/analytics v0.2.13 h1:PX6hryuEebeiDjbJcTVUZkgKilaRCjcK7e2qYfkI
 github.com/strongo/analytics v0.2.13/go.mod h1:W4aWOQ2crlGOLsRncKxpoflfbNqkoXA8BR1XHdSI7/8=
 github.com/strongo/i18n v0.8.27 h1:dyw969ZXJicwLpEu+gmQn8wo6DNtUztam7Yze3BlPdY=
 github.com/strongo/i18n v0.8.27/go.mod h1:Vu4TUIEKXZi1TPI6TMheiILDvc8dmo6Yi9qfY3UeDo4=
-github.com/strongo/logus v0.4.9 h1:r2e5P96M3oqBCm1MyDrVSrixQaFaSIYnNJi6StFT/Ag=
-github.com/strongo/logus v0.4.9/go.mod h1:ylHN4tfT7HJVrC6gHje95QU1Yf8iF/9GfzMx0T0Y0Rs=
+github.com/strongo/logus v0.4.10 h1:OldDBPaluH2P+X+8k7CUxrF1RRt0MvR8DBrKELdEdcc=
+github.com/strongo/logus v0.4.10/go.mod h1:m34juQCRv76Rq9gHbdmkzTg5aBGdy1MjX6vvYSrF654=
 github.com/strongo/slice v0.3.10 h1:FeODEVCsR+1WHbw44eshB4++HhY1fNR9zJyJ6zns6zo=
 github.com/strongo/slice v0.3.10/go.mod h1:XkxT6IjPgsI0LnuvFCQL6wPLZarQ8dzrGiuuehUtt1A=
 github.com/strongo/validation v0.0.19 h1:oUGIS2OAlHnl7cR8U5xJVZWYy8NYcfegTVy1dTGx50Y=
