@@ -9,7 +9,7 @@ require (
 	github.com/bots-go-framework/bots-fw v0.77.10
 	github.com/bots-go-framework/bots-fw-store v0.14.2
 	github.com/bots-go-framework/bots-go-core v0.3.10
-	github.com/strongo/logus v0.4.9
+	github.com/strongo/logus v0.4.10
 )
 
 require (
