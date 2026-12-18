@@ -1,5 +1,5 @@
-github.com/bots-go-framework/bots-api-whatsapp v0.3.14 h1:uMTQOytU3gJt0vuQ5CirXbp8p9pXYuhcM9N2NHyOLa8=
-github.com/bots-go-framework/bots-api-whatsapp v0.3.14/go.mod h1:geqBnSnMLJIFio1iClhz5CcMJc1R+XU8JsLCh9fYuk8=
+github.com/bots-go-framework/bots-api-whatsapp v0.3.15 h1:9WftAOo8ly7kh5oVu2c8QQ6QGWih5inUwcsJzq333Ug=
+github.com/bots-go-framework/bots-api-whatsapp v0.3.15/go.mod h1:VQ73Frv2cVUd74yRhCt8CNxvb3vxEkXA+lS552J2Gpg=
 github.com/bots-go-framework/bots-fw v0.77.10 h1:+t4NIz688zMHh5fI1rLIsi4O8hawik/DzLvCdGOClOs=
 github.com/bots-go-framework/bots-fw v0.77.10/go.mod h1:E+9cfGWfvPqXCsSpmTYzSboMWWkp4kNC/bwAXx4X+uc=
 github.com/bots-go-framework/bots-fw-store v0.14.2 h1:j/tiJ15/ZaKg5vjcvU4nNotzWMzZPiPdiw33ESTzS+c=
